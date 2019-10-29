@@ -1,4 +1,4 @@
-## `users`
+## `Users`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,10 +9,33 @@
 | updated_at      | datetime  | not null                  |
 
 
-## `cities`
+## `Cities`
+| Column Name     | Data Type | Details                   |
+|:-----------------:|:-----------:|:---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null, indexed, unique |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 
-## `articles`
+## `Breweries`
+| Column Name     | Data Type | Details                   |
+|:-----------------:|:-----------:|:---------------------------|
+| id              | integer   | not null, primary key     |
+| name            | string    | not null, indexed, unique |
+| city_id         | integer   | not null, indexed, unique |
+| top_beer        | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 
-## `maps`
+## `Media`
+| Column Name     | Data Type | Details                   |
+|:-----------------:|:-----------:|:---------------------------|
+| id              | integer   | not null, primary key     |
+| type            | string    | not null                  |
+| title           | string    | not null, indexed, unique |
+| author          | string    | not null                  |
+| body            | string    |                           |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
