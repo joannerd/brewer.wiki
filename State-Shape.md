@@ -15,89 +15,64 @@
         email: "person3@email.com"
       }
     },
-    feed:{
+    cities:{
        1:{
         id: 1,
-        title: "category1"
-      }
+        name: "Boston",
+        state: "Massachusetts"
+      },
       2:{
         id: 2,
-        title: "category2"
-      }
+        name: "San Francisco",
+        state: "California"
+      },
       3:{
         id: 3,
-        title: "category3"
+        name: "Kalamazoo",
+        state: "Michigan"
       }
-    }
-    stories:{
+    },
+    breweries:{
       1:{
         id: 1,
-        title: "sometitle1",
-        body: "somebody1",
-        author_id: 13,
-      }
+        name: "Lord Hobo Brewing Company",
+        city_id: 1,
+        top_beer: "Consolation Prize",
+      },
       2:{
         id: 2,
-        title: "sometitle2",
-        body: "somebody1",
-        author_id: 32,
-      }
+        name: "Bell's Brewery",
+        city_id: 3,
+        top_beer: "Oberon Ale",
+      },
       3:{
         id: 3,
-        title: "sometitle3",
-        body: "somebody3",
-        author_id: 20,
+        name: "Lamplighter Brewery",
+        city_id: 1,
+        top_beer: "Rabbit Rabbit",
       }
-    }
-    comments:{
+    },
+    media:{
       1:{
         id: 1,
-        body: "somebody1",
-        author_id: 13
-      }
+        type: "somebody1",
+        title: 13,
+        author: "somebody1",
+        body: "somebody1"
+      },
       2:{
         id: 2,
-        body: "somebody2",
-        author_id: 32
-      }
+        type: "somebody2",
+        title: 32,
+        author: "somebody1",
+        body: "somebody1"
+      },
       3:{
         id: 2,
-        body: "somebody2",
-        author_id: 20
-      }
-    }
-    claps:{
-      1:{
-        id: 1,
-        comment_id: 1,
-        story_id: 1
-      }
-      2:{
-        id: 2,
-        comment_id: 2,
-        story_id: 2
-      }
-      3:{
-        id: 3,
-        comment_id: 3,
-        story_id: 3
-      }
-    }
-    follows:{
-      1:{
-        id: 1,
-        follower_id: 13,
-        folowee_id: 20
-      }
-      2:{
-        id: 2,
-        follower_id: 32,
-        folowee_id: 32
-      }
-      3:{
-        id: 3,
-        follower_id: 13,
-        folowee_id: 13
+        type: "somebody2",
+        title: 20,
+        author: "somebody1",
+        body: "somebody1"
       }
     }
   }
