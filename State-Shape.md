@@ -55,24 +55,27 @@
     media:{
       1:{
         id: 1,
-        type: "somebody1",
-        title: 13,
-        author: "somebody1",
-        body: "somebody1"
+        city_id: 1,
+        type: "article",
+        title: "Thelonious Monk-Inspired Beer Returns After Settlement With Musician’s Estate",
+        author: "Caleb Pershan",
+        body: "https://sf.eater.com/2019/2/21/18233883/north-coast-brewing-brother-thelonious-monk-ale-beer-back-settlement-lawsuit-available"
       },
       2:{
         id: 2,
-        type: "somebody2",
-        title: 32,
-        author: "somebody1",
-        body: "somebody1"
+        city_id: 2,
+        type: "events",
+        title: "The 15 Best Beer Week Events in the East Bay",
+        author: "Janelle Bitker",
+        body: "https://sf.eater.com/2019/1/16/18185375/best-sf-beer-week-events-2019-east-bay"
       },
       3:{
         id: 2,
-        type: "somebody2",
-        title: 20,
-        author: "somebody1",
-        body: "somebody1"
+        city_id: 1,
+        type: "article",
+        title: "Beer & Mortar: Tales of Boston-Area Breweries",
+        author: "Alex Wilking",
+        body: "https://boston.eater.com/2016/4/1/11344424/boston-breweries"
       }
     }
   }
