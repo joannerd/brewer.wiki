@@ -1,5 +1,5 @@
 # Brewer Design Documents
 Welcome to the Brewer wiki!
 
-* <a href="#">Schema</a>
-* <a href="#">Sample State</a>
+* <a href="https://github.com/junnac/brewer/wiki/Schema">Schema</a>
+* <a href="https://github.com/junnac/brewer/wiki/State-Shape">Sample State</a>
