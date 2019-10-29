@@ -37,6 +37,6 @@
 | type            | string    | not null                  |
 | title           | string    | not null, indexed, unique |
 | author          | string    | not null                  |
-| body            | string    | not null                  |
+| body            | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
