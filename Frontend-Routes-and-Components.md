@@ -15,15 +15,21 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/signup`
   * `SessionForm`
 * `/feed`
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+  * `GuideIndex`
+    * `GuideIndexItem`
+  * `ArticleIndex`
+    * `ArticleIndexItem`
+  * `CitiesIndex`
+    * `CitiesIndexItem`
+  * `BreweryIndex`
+    * `BreweryIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `FavoriteBreweryIndex`
+    * `FavoriteBreweryIndexItem`
+* `/brewery/new`
+  * `BreweryForm`
+* `/brewery/:breweryId`
+  * `BreweryShow`
+* `/brewery/:breweryId/edit`
+  * `BreweryForm`
