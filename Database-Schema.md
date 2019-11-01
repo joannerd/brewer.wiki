@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,7 +9,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-## `Cities`
+## `cities`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
@@ -19,7 +19,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-## `Breweries`
+## `breweries`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
@@ -30,7 +30,7 @@
 | updated_at      | datetime  | not null                  |
 
 
-## `Media`
+## `media`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
