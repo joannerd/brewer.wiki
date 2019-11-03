@@ -23,20 +23,33 @@
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
-| name            | string    | not null, indexed, unique |
 | city_id         | integer   | not null, indexed, unique |
-| top_beer        | string    | not null                  |
+| guide_id        | integer   | not null, indexed, unique |
+| name            | string    | not null, indexed, unique |
+| address         | string    | not null                  |
+| hours           | string    | not null                  |
+| website         | string    | not null                  |
+| logo_url        | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 
-## `media`
+## `guides`
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
-| type            | string    | not null                  |
+| city_id         | integer   | not null, indexed, unique |
 | title           | string    | not null, indexed, unique |
-| author          | string    | not null                  |
 | body            | text      | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
+
+
+## `favorites`
+| Column Name     | Data Type | Details                   |
+|:-----------------:|:-----------:|:---------------------------|
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed, unique |
+| brewery_id      | integer   | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
