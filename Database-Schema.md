@@ -23,13 +23,13 @@
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
-| city_id         | integer   | not null, indexed, unique |
-| guide_id        | integer   | not null, indexed, unique |
 | name            | string    | not null, indexed, unique |
 | lat             | float     | not null                  |
 | lng             | float     | not null                  |
 | address         | string    | not null                  |
 | website         | string    | not null                  |
+| city_id         | integer   | not null, indexed, unique |
+| guide_id        | integer   | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -38,9 +38,9 @@
 | Column Name     | Data Type | Details                   |
 |:-----------------:|:-----------:|:---------------------------|
 | id              | integer   | not null, primary key     |
-| city_id         | integer   | not null, indexed, unique |
 | title           | string    | not null, indexed, unique |
 | body            | text      | not null                  |
+| city_id         | integer   | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
