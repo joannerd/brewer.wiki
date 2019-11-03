@@ -30,7 +30,6 @@
 | lng             | float     | not null                  |
 | address         | string    | not null                  |
 | website         | string    | not null                  |
-| logo_url        | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
