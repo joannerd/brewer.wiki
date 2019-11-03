@@ -39,57 +39,51 @@
       1:{
         id: 1,
         name: "Lord Hobo Brewing Company",
-        cityId: 1,
         address: "5 Draper St, Woburn, MA 01801",
-        topBeer: "Consolation Prize",
-        logoImage: "..."
+        lat: 42.476323,
+        lng: -71.128895,
+        website: lordhobobrewing.com
+        cityId: 1,
+        guideId: 1
       },
       2:{
         id: 2,
         name: "Bell's Brewery",
-        city_id: 3,
         address: "355 E Kalamazoo Ave, Kalamazoo, MI 49007",
-        topBeer: "Oberon Ale",
-        logoImage: "..."
+        lat: 42.295153,
+        lng: -85.578998,
+        website: bellsbeer.com
+        cityId: 3,
+        guideId: 3
       },
       3:{
         id: 3,
-        name: "Lamplighter Brewery",
-        city_id: 1,
+        name: "Lamplighter Brewing Co.",
         address: "284 Broadway, Cambridge, MA 02139",
-        topBeer: "Rabbit Rabbit",
-        logoImage: "..."
+        lat: 42.368241,
+        lng: -71.097918,
+        website: lamplighterbrewing.com
+        cityId: 1,
+        guideId: 1
       }
     },
-    media:{
+    guides:{
       1:{
         id: 1,
-        cityId: 1,
-        type: "article",
-        title: "Thelonious Monk-Inspired Beer Returns After Settlement With Musician’s Estate",
-        author: "Caleb Pershan",
-        body: "https://sf.eater.com/2019/2/21/18233883/north-coast-brewing-brother-thelonious-monk-ale-beer-back-settlement-lawsuit-available"
+        title: "Best Breweries in Cambridge"
+        body: "..."
+        cityId: 1
       },
       2:{
         id: 2,
-        cityId: 2,
-        type: "events",
-        title: "The 15 Best Beer Week Events in the East Bay",
-        author: "Janelle Bitker",
-        body: "https://sf.eater.com/2019/1/16/18185375/best-sf-beer-week-events-2019-east-bay"
-      },
-      3:{
-        id: 2,
-        cityId: 1,
-        type: "article",
-        title: "Beer & Mortar: Tales of Boston-Area Breweries",
-        author: "Alex Wilking",
-        body: "https://boston.eater.com/2016/4/1/11344424/boston-breweries"
+        title: "Best Breweries in San Francisco"
+        body: "..."
+        cityId: 2
       }
     }
   },
   session: {
-    id: 3
+    id: 1
   },
   errors: {
     session: []
