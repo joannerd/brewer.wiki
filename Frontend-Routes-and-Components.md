@@ -17,8 +17,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/feed`
   * `GuideIndex`
     * `GuideIndexItem`
-  * `ArticleIndex`
-    * `ArticleIndexItem`
   * `CitiesIndex`
     * `CitiesIndexItem`
   * `BreweryIndex`
@@ -27,9 +25,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProfileComponent`
   * `FavoriteBreweryIndex`
     * `FavoriteBreweryIndexItem`
-* `/brewery/new`
-  * `BreweryForm`
-* `/brewery/:breweryId`
-  * `BreweryShow`
-* `/brewery/:breweryId/edit`
-  * `BreweryForm`
+* `/guides/:guideId/comments/new`
+  * `CommentForm`
+* `/guides/:guideId/comments`
+  * `GuideComments`
+* `/guides/:guideId/comments/:commentId/edit`
+  * `CommentForm`
