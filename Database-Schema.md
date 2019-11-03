@@ -26,8 +26,8 @@
 | city_id         | integer   | not null, indexed, unique |
 | guide_id        | integer   | not null, indexed, unique |
 | name            | string    | not null, indexed, unique |
-| lat             | string    | not null                  |
-| lng             | string    | not null                  |
+| lat             | float     | not null                  |
+| lng             | float     | not null                  |
 | address         | string    | not null                  |
 | website         | string    | not null                  |
 | logo_url        | string    | not null                  |
