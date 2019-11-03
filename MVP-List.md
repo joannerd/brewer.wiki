@@ -27,3 +27,6 @@ Brewer is an Eater clone containing guides, articles, and videos about breweries
 * Favorited breweries can be accessed on the brewery index page with a 'Favorited' filter
 
 ### 7. Production README (11/14/2019, 0.5 day)
+
+### 8. Bonus: Comments
+* Users can create and delete comments on guide pages
