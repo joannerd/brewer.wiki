@@ -28,8 +28,8 @@
 | lng             | float     | not null                  |
 | address         | string    | not null                  |
 | website         | string    | not null                  |
-| city_id         | integer   | not null, indexed, unique |
-| guide_id        | integer   | not null, indexed, unique |
+| city_id         | integer   | not null, indexed         |
+| guide_id        | integer   | not null, indexed         |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
