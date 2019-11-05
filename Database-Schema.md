@@ -1,6 +1,6 @@
 ## `users`
 | Column Name     | Data Type | Details                   |
-|:-----------------:|:-----------:|:----------------------|
+|:-----------------|:-----------:|:----------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, unique          |
 | `email`           | string    | not null, indexed, unique |
@@ -12,7 +12,7 @@
 
 ## `cities`
 | Column Name     | Data Type | Details                   |
-|:-----------------:|:-----------:|:----------------------|
+|:-----------------|:-----------:|:----------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed, unique |
 | `state`           | string    | not null, indexed         |
@@ -22,7 +22,7 @@
 
 ## `breweries`
 | Column Name     | Data Type | Details                        |
-|:-----------------:|:-----------:|:---------------------------|
+|:-----------------|:-----------:|:---------------------------|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null, indexed, unique      |
 | `lat`             | float     | not null                       |
@@ -37,7 +37,7 @@
 
 ## `guides`
 | Column Name     | Data Type | Details                                |
-|:-----------------:|:-----------:|:-----------------------------------|
+|:-----------------|:-----------:|:-----------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `title`           | string    | not null, indexed, unique              |
 | `body`            | text      | not null                               |
@@ -48,7 +48,7 @@
 
 ## `breweries_guides`
 | Column Name     | Data Type | Details                                |
-|:-----------------:|:-----------:|:-----------------------------------|
+|:-----------------|:-----------:|:-----------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `brewery_id`      | integer   | not null, indexed, unique, foreign key |
 | `created_at`      | datetime  | not null                               |
@@ -57,7 +57,7 @@
 
 ## `favorites`
 | Column Name     | Data Type | Details                                |
-|:-----------------:|:-----------:|:-----------------------------------|
+|:-----------------|:-----------:|:-----------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `user_id`         | integer   | not null, indexed, unique, foreign key |
 | `brewery_id`      | integer   | not null, indexed, unique, foreign key |
