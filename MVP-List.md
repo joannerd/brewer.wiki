@@ -15,11 +15,11 @@ Brewer is an Eater clone containing guides, articles, and videos about breweries
   * Website
   * Description / blurb
 
-### 4. Guides (guides and maps) (11/10/2019, 2 days)
+### 4. Guides (guides and maps) (11/8/2019, 2 days)
 * Logged in users can view a list of brewery guides on the home page
 * Logged in users can view and favorite breweries
 
-### 5. Search / filters (location) (11/8/2019, 2 days)
+### 5. Search / filters (location) (11/10/2019, 2 days)
 * Search for breweries and guides
 * Filter breweries and guides based on location
 
