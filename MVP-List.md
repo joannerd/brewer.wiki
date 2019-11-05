@@ -7,20 +7,21 @@ Brewer is an Eater clone containing guides, articles, and videos about breweries
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (view guides/maps, favorite breweries)
 
-### 3. Brewery Page (11/6/2019, 2 days)
+### 3. Brewery Component (11/6/2019, 2 days)
 * Display business profile
   * Logo
   * Hours
   * Address
   * Website
+  * Description / blurb
 
-### 4. Search / filters (location) (11/8/2019, 2 days)
-* Search for breweries and guides
-* Filter breweries and guides based on location
-
-### 5. Guides (guides and maps) (11/10/2019, 2 days)
+### 4. Guides (guides and maps) (11/10/2019, 2 days)
 * Logged in users can view a list of brewery guides on the home page
 * Logged in users can view and favorite breweries
+
+### 5. Search / filters (location) (11/8/2019, 2 days)
+* Search for breweries and guides
+* Filter breweries and guides based on location
 
 ### 6. Favorites (11/12/2019, 2 days)
 * Logged in users can favorite breweries
