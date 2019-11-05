@@ -19,5 +19,5 @@
 * `GET /api/guides/:id` - return specific guide show page
 
 ### `favorites`
-* `POST /api/breweries/:breweryId/favorites` - favorites a brewery
-* `DELETE /api/breweries/:breweryId/favorites` - removes a favorite
+* `POST /api/breweries/:brewery_id/favorites` - favorites a brewery
+* `DELETE /api/breweries/:brewery_id/favorites` - removes a favorite
