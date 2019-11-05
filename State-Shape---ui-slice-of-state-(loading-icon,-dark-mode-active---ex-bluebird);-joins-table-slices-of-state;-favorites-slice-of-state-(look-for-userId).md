@@ -4,18 +4,15 @@
      users:{
       1:{
         id: 1,
-        email: "person1@email.com",
-        favoriteBreweryIds: [2, 3]
+        email: "person1@email.com"
       },
       2:{
         id: 2,
-        email: "person2@email.com",
-        favoriteBreweryIds: [1]
+        email: "person2@email.com"
       },
       3:{
         id: 3,
-        email: "person3@email.com",
-        favoriteBreweryIds: [1, 2, 3]
+        email: "person3@email.com"
       }
     },
     cities:{
