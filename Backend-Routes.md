@@ -5,8 +5,6 @@
 ### `users`
 * `GET /api/users/:id` - returns user profile and list of favorite breweries
 * `POST /api/users` - sign up
-* `PATCH /api/users/:id` - edit user information
-* `DELETE /api/users/:id` - delete user
 
 ### `session`
 * `POST /api/session` - log in
@@ -15,6 +13,10 @@
 ### `breweries`
 * `GET /api/breweries` - returns relevant breweries
 * `GET /api/breweries/:id` - return story <== don't need
+
+### `guides`
+* `GET /api/guides` - returns list of all guides
+* `GET /api/guides/:id` - return specific guide show page
 
 ### `favorites`
 * `POST /api/breweries/:breweryId/favorites` - favorites a brewery
