@@ -12,7 +12,6 @@
 
 ### `breweries`
 * `GET /api/breweries` - returns relevant breweries
-* `GET /api/breweries/:id` - return story <== don't need
 
 ### `guides`
 * `GET /api/guides` - returns list of all guides
