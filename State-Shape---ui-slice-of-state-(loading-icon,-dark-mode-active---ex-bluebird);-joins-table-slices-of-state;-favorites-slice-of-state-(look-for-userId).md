@@ -93,6 +93,9 @@
         breweryId: 2
       }
     }
+  }
+  ui: {
+    loading: true/false
   },
   session: {
     id: 1
