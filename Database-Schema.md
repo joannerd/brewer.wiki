@@ -2,7 +2,7 @@
 | Column Name     | Data Type | Details                   |
 |:-----------------|:-----------:|:----------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, unique          |
+| `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -46,7 +46,7 @@
 | `updated_at`      | datetime  | not null                               |
 
 
-## `breweries_guides`
+## `brewery_guides`
 | Column Name     | Data Type | Details                                |
 |:-----------------|:-----------:|:-----------------------------------|
 | `id`              | integer   | not null, primary key                  |
