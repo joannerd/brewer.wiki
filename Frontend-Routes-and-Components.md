@@ -25,7 +25,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProfileComponent`
   * `FavoriteBreweryIndex`
     * `FavoriteBreweryIndexItem`
-* `/guides/:guideId/comments/new`
+* `/guides/:guideId/comments/new` -- comments form on guide show page
   * `CommentForm`
 * `/guides/:guideId/comments`
   * `GuideComments`
