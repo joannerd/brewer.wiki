@@ -15,9 +15,6 @@
 ### `breweries`
 * `GET /api/breweries` - returns relevant breweries
 * `GET /api/breweries/:id` - return story
-* `POST /api/breweries` - creates brewery
-* `PATCH /api/breweries/:id` - updates brewery
-* `DELETE /api/breweries/:id` - removes brewery
 
 ### `favorites`
 * `POST /api/breweries/:breweryId/favorites` - favorites a brewery
