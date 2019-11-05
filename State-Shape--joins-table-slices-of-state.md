@@ -81,6 +81,18 @@
         cityId: 2
       }
     },
+    breweryGuides:{
+      1:{
+        id: 1,
+        breweryId: 3,
+        guideId: 1
+      },
+      2:{
+        id: 2,
+        breweryId: 2,
+        guideId: 1
+      }
+    },
     favorites:{
       1:{
         id: 1,
