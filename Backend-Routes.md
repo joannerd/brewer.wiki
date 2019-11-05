@@ -14,7 +14,7 @@
 
 ### `breweries`
 * `GET /api/breweries` - returns relevant breweries
-* `GET /api/breweries/:id` - return story
+* `GET /api/breweries/:id` - return story <== don't need
 
 ### `favorites`
 * `POST /api/breweries/:breweryId/favorites` - favorites a brewery
