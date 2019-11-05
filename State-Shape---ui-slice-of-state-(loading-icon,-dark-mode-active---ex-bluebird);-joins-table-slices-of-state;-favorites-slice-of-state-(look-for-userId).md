@@ -80,6 +80,18 @@
         body: "..."
         cityId: 2
       }
+    },
+    favorites:{
+      1:{
+        id: 1,
+        userId: 3,
+        breweryId: 1
+      },
+      2:{
+        id: 2,
+        userId: 1,
+        breweryId: 2
+      }
     }
   },
   session: {
