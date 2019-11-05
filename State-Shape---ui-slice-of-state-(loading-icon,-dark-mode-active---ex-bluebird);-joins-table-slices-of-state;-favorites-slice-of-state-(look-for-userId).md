@@ -4,14 +4,17 @@
      users:{
       1:{
         id: 1,
+        username: user1,
         email: "person1@email.com"
       },
       2:{
         id: 2,
+        username: user2,
         email: "person2@email.com"
       },
       3:{
         id: 3,
+        username: user3,
         email: "person3@email.com"
       }
     },
@@ -39,9 +42,9 @@
         address: "5 Draper St, Woburn, MA 01801",
         lat: 42.476323,
         lng: -71.128895,
-        website: lordhobobrewing.com
+        website: lordhobobrewing.com,
+        description: "..."
         cityId: 1,
-        guideId: 1
       },
       2:{
         id: 2,
@@ -49,9 +52,9 @@
         address: "355 E Kalamazoo Ave, Kalamazoo, MI 49007",
         lat: 42.295153,
         lng: -85.578998,
-        website: bellsbeer.com
+        website: bellsbeer.com,
+        description: "..."
         cityId: 3,
-        guideId: 3
       },
       3:{
         id: 3,
@@ -59,9 +62,9 @@
         address: "284 Broadway, Cambridge, MA 02139",
         lat: 42.368241,
         lng: -71.097918,
-        website: lamplighterbrewing.com
+        website: lamplighterbrewing.com,
+        description: "..."
         cityId: 1,
-        guideId: 1
       }
     },
     guides:{
