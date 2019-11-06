@@ -42,7 +42,7 @@
         address: "5 Draper St, Woburn, MA 01801",
         lat: 42.476323,
         lng: -71.128895,
-        website: lordhobobrewing.com,
+        website: "lordhobobrewing.com",
         description: "..."
         cityId: 1,
       },
@@ -52,7 +52,7 @@
         address: "355 E Kalamazoo Ave, Kalamazoo, MI 49007",
         lat: 42.295153,
         lng: -85.578998,
-        website: bellsbeer.com,
+        website: "bellsbeer.com",
         description: "..."
         cityId: 3,
       },
@@ -62,7 +62,7 @@
         address: "284 Broadway, Cambridge, MA 02139",
         lat: 42.368241,
         lng: -71.097918,
-        website: lamplighterbrewing.com,
+        website: "lamplighterbrewing.com",
         description: "..."
         cityId: 1,
       }
