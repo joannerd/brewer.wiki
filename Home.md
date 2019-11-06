@@ -1,7 +1,7 @@
 # Brewer Design Documents
 Welcome to the Brewer wiki!
 
-~<a href="#">Brewer Live</a>~
+~<a href="https://junnac-brewer.herokuapp.com/">Brewer Live</a>~
 
 * <a href="https://github.com/junnac/brewer/wiki/MVP-List">MVP List</a>
 * <a href="https://github.com/junnac/brewer/wiki/Database-Schema">Database Schema</a>
