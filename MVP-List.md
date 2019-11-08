@@ -29,7 +29,7 @@ Brewer is an Eater clone containing guides, articles, and videos about breweries
 
 ### 7. Production README (11/14/2019, 0.5 day)
 
-### 8. Bonus: Comments
+### 8. Bonus: Create Guides
 * Users can select breweries to create guides
 
 ### 9. Bonus: Comments
