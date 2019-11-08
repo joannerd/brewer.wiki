@@ -10,7 +10,6 @@ Brewer is an Eater clone containing guides, articles, and videos about breweries
 ### 3. Brewery Component (11/6/2019, 2 days)
 * Display business profile
   * Logo
-  * Hours
   * Address
   * Website
   * Description
